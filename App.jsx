@@ -145,13 +145,17 @@ function App() {
             throughout the complete research lifecycle, enhancing quality while preserving human agency.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
-              <Download className="h-5 w-5 mr-2" />
-              Download Repository
+            <Button size="lg" className="bg-blue-600 hover:bg-blue-700" asChild>
+              <a href="https://github.com/Robertstar2000/HMAP/archive/refs/heads/main.zip">
+                <Download className="h-5 w-5 mr-2" />
+                Download Repository
+              </a>
             </Button>
-            <Button variant="outline" size="lg">
-              <BookOpen className="h-5 w-5 mr-2" />
-              Read Documentation
+            <Button variant="outline" size="lg" asChild>
+              <a href="README.md">
+                <BookOpen className="h-5 w-5 mr-2" />
+                Read Documentation
+              </a>
             </Button>
           </div>
         </div>
@@ -221,7 +225,7 @@ function App() {
                 How HMAP Works
               </h2>
               <Card className="p-8">
-                <div className="grid md:grid-cols-3 gap-8">
+                <div className="grid md:grid-cols-3 gap-8 items-center">
                   <div className="text-center">
                     <div className="bg-blue-100 dark:bg-blue-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                       <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">1</span>
@@ -230,6 +234,9 @@ function App() {
                     <p className="text-gray-600 dark:text-gray-300">
                       Collaborate with AI to establish scope, boundaries, and objectives for your research project.
                     </p>
+                  </div>
+                  <div className="text-center text-5xl font-thin text-gray-400 dark:text-gray-500">
+                    →
                   </div>
                   <div className="text-center">
                     <div className="bg-blue-100 dark:bg-blue-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
@@ -240,7 +247,12 @@ function App() {
                       Work through structured workflows with AI assistance while maintaining human oversight at key decision points.
                     </p>
                   </div>
-                  <div className="text-center">
+                </div>
+                <div className="text-center text-5xl font-thin text-gray-400 dark:text-gray-500 my-4">
+                  ↓
+                </div>
+                <div className="grid md:grid-cols-3 gap-8 items-center">
+                  <div className="text-center col-start-2">
                     <div className="bg-blue-100 dark:bg-blue-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                       <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">3</span>
                     </div>
@@ -447,21 +459,29 @@ function App() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  <Button className="w-full justify-start" variant="outline">
-                    <Github className="h-4 w-4 mr-2" />
-                    Complete Repository ZIP
+                  <Button className="w-full justify-start" variant="outline" asChild>
+                    <a href="https://github.com/Robertstar2000/HMAP/archive/refs/heads/main.zip">
+                      <Github className="h-4 w-4 mr-2" />
+                      Complete Repository ZIP
+                    </a>
                   </Button>
-                  <Button className="w-full justify-start" variant="outline">
-                    <FileText className="h-4 w-4 mr-2" />
-                    Scientific Paper PDF
+                  <Button className="w-full justify-start" variant="outline" asChild>
+                    <a href="papers/scientific-article.md" download>
+                      <FileText className="h-4 w-4 mr-2" />
+                      Scientific Paper
+                    </a>
                   </Button>
-                  <Button className="w-full justify-start" variant="outline">
-                    <BookOpen className="h-4 w-4 mr-2" />
-                    Implementation Guide
+                  <Button className="w-full justify-start" variant="outline" asChild>
+                    <a href="docs/getting-started.md" download>
+                      <BookOpen className="h-4 w-4 mr-2" />
+                      Implementation Guide
+                    </a>
                   </Button>
-                  <Button className="w-full justify-start" variant="outline">
-                    <Users className="h-4 w-4 mr-2" />
-                    Researcher Directory
+                  <Button className="w-full justify-start" variant="outline" asChild>
+                    <a href="docs/HMAP Researchers and Contacts.md" download>
+                      <Users className="h-4 w-4 mr-2" />
+                      Researcher Directory
+                    </a>
                   </Button>
                 </CardContent>
               </Card>
@@ -570,18 +590,18 @@ function App() {
             <div>
               <h4 className="font-semibold mb-4">Resources</h4>
               <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                <li><a href="#" className="hover:text-blue-600">Documentation</a></li>
-                <li><a href="#" className="hover:text-blue-600">Research Papers</a></li>
-                <li><a href="#" className="hover:text-blue-600">Implementation Guide</a></li>
-                <li><a href="#" className="hover:text-blue-600">Case Studies</a></li>
+                <li><a href="README.md" className="hover:text-blue-600">Documentation</a></li>
+                <li><a href="papers/scientific-article.md" className="hover:text-blue-600">Research Papers</a></li>
+                <li><a href="docs/getting-started.md" className="hover:text-blue-600">Implementation Guide</a></li>
+                <li><a href="docs/hyperion_analysis.md" className="hover:text-blue-600">Case Studies</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Community</h4>
               <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                <li><a href="#" className="hover:text-blue-600">Researcher Directory</a></li>
-                <li><a href="#" className="hover:text-blue-600">Contributing</a></li>
-                <li><a href="#" className="hover:text-blue-600">Discussions</a></li>
+                <li><a href="docs/HMAP Researchers and Contacts.md" className="hover:text-blue-600">Researcher Directory</a></li>
+                <li><a href="docs/Contributing to HMAP.md" className="hover:text-blue-600">Contributing</a></li>
+                <li><a href="https://github.com/Robertstar2000/HMAP/discussions" className="hover:text-blue-600">Discussions</a></li>
                 <li><a href="#" className="hover:text-blue-600">Events</a></li>
               </ul>
             </div>
