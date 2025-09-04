@@ -28,45 +28,45 @@ function App() {
     {
       icon: <Brain className="h-8 w-8" />,
       title: "Systematic Mediation",
-      description: "Human researchers actively participate in and validate each significant step of the research process."
+      description: "Human experts actively participate in and validate each significant step of the process."
     },
     {
       icon: <Users className="h-8 w-8" />,
       title: "Structured Collaboration",
-      description: "Clear roles, responsibilities, and interaction protocols for human researchers and AI agents."
+      description: "Clear roles, responsibilities, and interaction protocols for human experts and AI agents."
     },
     {
       icon: <Settings className="h-8 w-8" />,
       title: "Adaptive Workflow Management",
-      description: "Flexible frameworks that accommodate different research domains while maintaining systematic rigor."
+      description: "Flexible frameworks that accommodate different domains while maintaining systematic rigor."
     },
     {
       icon: <FileText className="h-8 w-8" />,
       title: "Comprehensive Documentation",
-      description: "Systematic recording of all research activities, decisions, and rationale for reproducibility."
+      description: "Systematic recording of all activities, decisions, and rationale for reproducibility."
     }
   ]
 
   const benefits = [
     {
       icon: <Zap className="h-6 w-6" />,
-      title: "74% Faster Literature Reviews",
-      description: "Dramatically accelerate systematic literature analysis while maintaining quality."
+      title: "Accelerated Timelines",
+      description: "Dramatically accelerate complex tasks like literature reviews and data analysis."
     },
     {
       icon: <Target className="h-6 w-6" />,
-      title: "23% Fewer Methodological Errors",
-      description: "Systematic validation reduces errors and improves research quality."
+      title: "Reduced Errors",
+      description: "Systematic validation and oversight reduce errors and improve overall quality."
     },
     {
       icon: <CheckCircle className="h-6 w-6" />,
-      title: "89% Reproducibility Rate",
-      description: "Comprehensive documentation enables successful replication of studies."
+      title: "Improved Reproducibility",
+      description: "Comprehensive documentation enables successful replication of processes and outcomes."
     },
     {
       icon: <Shield className="h-6 w-6" />,
       title: "Enhanced Quality Control",
-      description: "Multi-layered validation mechanisms ensure research integrity."
+      description: "Multi-layered validation mechanisms ensure process integrity and high-quality results."
     }
   ]
 
@@ -97,10 +97,10 @@ function App() {
                 Overview
               </button>
               <button 
-                onClick={() => setActiveSection('research')}
-                className={`text-sm font-medium transition-colors ${activeSection === 'research' ? 'text-blue-600' : 'text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400'}`}
+                onClick={() => setActiveSection('use-cases')}
+                className={`text-sm font-medium transition-colors ${activeSection === 'use-cases' ? 'text-blue-600' : 'text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400'}`}
               >
-                Research
+                Use Cases
               </button>
               <button 
                 onClick={() => setActiveSection('community')}
@@ -133,7 +133,7 @@ function App() {
           <div className="mb-8">
             <Badge variant="secondary" className="mb-4">
               <Lightbulb className="h-4 w-4 mr-2" />
-              Revolutionary Research Framework
+              A Revolutionary Framework for Complex Problem-Solving
             </Badge>
           </div>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
@@ -141,8 +141,8 @@ function App() {
             <span className="text-blue-600 dark:text-blue-400"> Agentic Process</span>
           </h1>
           <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-            A systematic framework for structuring collaboration between human researchers and AI agents 
-            throughout the complete research lifecycle, enhancing quality while preserving human agency.
+            A systematic framework for structuring collaboration between human experts and AI agents
+            throughout the complete lifecycle of complex tasks, enhancing quality while preserving human agency.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700" asChild>
@@ -166,7 +166,7 @@ function App() {
         <Tabs value={activeSection} onValueChange={setActiveSection} className="w-full">
           <TabsList className="grid w-full grid-cols-4 mb-8">
             <TabsTrigger value="overview">Overview</TabsTrigger>
-            <TabsTrigger value="research">Research</TabsTrigger>
+            <TabsTrigger value="use-cases">Use Cases</TabsTrigger>
             <TabsTrigger value="community">Community</TabsTrigger>
             <TabsTrigger value="resources">Resources</TabsTrigger>
           </TabsList>
@@ -230,9 +230,9 @@ function App() {
                     <div className="bg-blue-100 dark:bg-blue-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
                       <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">1</span>
                     </div>
-                    <h3 className="text-xl font-semibold mb-2">Define Research Domain</h3>
+                    <h3 className="text-xl font-semibold mb-2">Define Domain</h3>
                     <p className="text-gray-600 dark:text-gray-300">
-                      Collaborate with AI to establish scope, boundaries, and objectives for your research project.
+                      Collaborate with AI to establish scope, boundaries, and objectives for your project.
                     </p>
                   </div>
                   <div className="text-center text-5xl font-thin text-gray-400 dark:text-gray-500">
@@ -258,7 +258,7 @@ function App() {
                     </div>
                     <h3 className="text-xl font-semibold mb-2">Quality Assurance</h3>
                     <p className="text-gray-600 dark:text-gray-300">
-                      Comprehensive validation and documentation ensure research integrity and reproducibility.
+                      Comprehensive validation and documentation ensure integrity and reproducibility.
                     </p>
                   </div>
                 </div>
@@ -266,109 +266,70 @@ function App() {
             </section>
           </TabsContent>
 
-          {/* Research Tab */}
-          <TabsContent value="research" className="space-y-8">
-            <div className="grid md:grid-cols-2 gap-8">
+          {/* Use Cases Tab */}
+          <TabsContent value="use-cases" className="space-y-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               <Card>
                 <CardHeader>
-                  <CardTitle className="flex items-center">
-                    <FileText className="h-5 w-5 mr-2" />
-                    Academic Papers
-                  </CardTitle>
-                  <CardDescription>
-                    Comprehensive research documentation and peer-reviewed publications
-                  </CardDescription>
+                  <CardTitle>Scientific Research</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="border-l-4 border-blue-500 pl-4">
-                    <h4 className="font-semibold">Scientific Article</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      15,847 words • 48 citations • Comprehensive theoretical framework
-                    </p>
-                  </div>
-                  <div className="border-l-4 border-green-500 pl-4">
-                    <h4 className="font-semibold">Layman's Guide</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      3,245 words • Accessible explanation • Real-world examples
-                    </p>
-                  </div>
-                  <div className="border-l-4 border-purple-500 pl-4">
-                    <h4 className="font-semibold">Implementation Paper</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      3,892 words • Technical details • Hyperion case study
-                    </p>
-                  </div>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Accelerate literature reviews, hypothesis generation, and data analysis while ensuring rigor.
+                  </p>
                 </CardContent>
               </Card>
-
               <Card>
                 <CardHeader>
-                  <CardTitle className="flex items-center">
-                    <Target className="h-5 w-5 mr-2" />
-                    Research Validation
-                  </CardTitle>
-                  <CardDescription>
-                    Empirical evidence and systematic evaluation results
-                  </CardDescription>
+                  <CardTitle>Engineering & Design</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="text-center p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg">
-                      <div className="text-2xl font-bold text-blue-600">74%</div>
-                      <div className="text-sm text-gray-600 dark:text-gray-300">Time Reduction</div>
-                    </div>
-                    <div className="text-center p-4 bg-green-50 dark:bg-green-900/20 rounded-lg">
-                      <div className="text-2xl font-bold text-green-600">89%</div>
-                      <div className="text-sm text-gray-600 dark:text-gray-300">Reproducibility</div>
-                    </div>
-                    <div className="text-center p-4 bg-purple-50 dark:bg-purple-900/20 rounded-lg">
-                      <div className="text-2xl font-bold text-purple-600">23%</div>
-                      <div className="text-sm text-gray-600 dark:text-gray-300">Fewer Errors</div>
-                    </div>
-                    <div className="text-center p-4 bg-orange-50 dark:bg-orange-900/20 rounded-lg">
-                      <div className="text-2xl font-bold text-orange-600">50+</div>
-                      <div className="text-sm text-gray-600 dark:text-gray-300">Researchers</div>
-                    </div>
-                  </div>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Systematically explore design spaces, manage complex project requirements, and automate documentation.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle>Drug Discovery</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Analyze molecular data, design experiments, and synthesize findings from vast datasets.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle>Legal & Policy Analysis</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Conduct comprehensive case law reviews, analyze regulatory changes, and draft policy documents.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle>Financial Analysis</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Perform systematic market analysis, generate investment theses, and ensure compliance.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle>Software Development</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">
+                    Assist in code review, test case generation, and documentation to improve software quality.
+                  </p>
                 </CardContent>
               </Card>
             </div>
-
-            <Card>
-              <CardHeader>
-                <CardTitle>Case Study: Hyperion System</CardTitle>
-                <CardDescription>
-                  Real-world implementation demonstrating HMAP principles in practice
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 dark:text-gray-300 mb-4">
-                  The Hyperion system serves as a proof-of-concept implementation of HMAP principles, 
-                  demonstrating how the theoretical framework can be translated into a practical, 
-                  deployable system that supports real-world research activities.
-                </p>
-                <div className="grid md:grid-cols-3 gap-4">
-                  <div className="p-4 border rounded-lg">
-                    <h4 className="font-semibold mb-2">Flask Backend</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      API system managing workflow state and AI integration
-                    </p>
-                  </div>
-                  <div className="p-4 border rounded-lg">
-                    <h4 className="font-semibold mb-2">React Frontend</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      User interface facilitating human-AI collaboration
-                    </p>
-                  </div>
-                  <div className="p-4 border rounded-lg">
-                    <h4 className="font-semibold mb-2">AI Integration</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-300">
-                      Google Gemini integration with human oversight
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
           </TabsContent>
 
           {/* Community Tab */}
@@ -377,10 +338,10 @@ function App() {
               <CardHeader>
                 <CardTitle className="flex items-center">
                   <Users className="h-5 w-5 mr-2" />
-                  Research Network
+                  Professional Network
                 </CardTitle>
                 <CardDescription>
-                  Connect with leading researchers in human-AI collaboration
+                  Connect with leading experts in human-AI collaboration
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -412,34 +373,34 @@ function App() {
                 <CardContent className="space-y-3">
                   <div className="flex items-center justify-between">
                     <span>Stanford HAI</span>
-                    <Badge>35+ Researchers</Badge>
+                    <Badge>35+ Experts</Badge>
                   </div>
                   <div className="flex items-center justify-between">
                     <span>MIT CSAIL</span>
-                    <Badge>12+ Researchers</Badge>
+                    <Badge>12+ Experts</Badge>
                   </div>
                   <div className="flex items-center justify-between">
                     <span>CMU HCII</span>
-                    <Badge>8+ Researchers</Badge>
+                    <Badge>8+ Experts</Badge>
                   </div>
                   <div className="flex items-center justify-between">
                     <span>UC Berkeley BAIR</span>
-                    <Badge>6+ Researchers</Badge>
+                    <Badge>6+ Experts</Badge>
                   </div>
                 </CardContent>
               </Card>
 
               <Card>
                 <CardHeader>
-                  <CardTitle>Research Areas</CardTitle>
+                  <CardTitle>Application Areas</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   <Badge variant="secondary">Human-AI Collaboration</Badge>
                   <Badge variant="secondary">Foundation Models</Badge>
-                  <Badge variant="secondary">Research Methodology</Badge>
+                  <Badge variant="secondary">Systematic Processes</Badge>
                   <Badge variant="secondary">AI Ethics & Safety</Badge>
                   <Badge variant="secondary">Human-Computer Interaction</Badge>
-                  <Badge variant="secondary">Computational Social Science</Badge>
+                  <Badge variant="secondary">Knowledge Work Automation</Badge>
                 </CardContent>
               </Card>
             </div>
@@ -480,7 +441,7 @@ function App() {
                   <Button className="w-full justify-start" variant="outline" asChild>
                     <a href="docs/HMAP Researchers and Contacts.md" download>
                       <Users className="h-4 w-4 mr-2" />
-                      Researcher Directory
+                      Expert Directory
                     </a>
                   </Button>
                 </CardContent>
@@ -529,7 +490,7 @@ function App() {
               <CardHeader>
                 <CardTitle>Getting Started</CardTitle>
                 <CardDescription>
-                  Step-by-step guide to implementing HMAP in your research
+                  Step-by-step guide to implementing HMAP in your work
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -563,7 +524,7 @@ function App() {
                     <div>
                       <h4 className="font-semibold">Join Community</h4>
                       <p className="text-sm text-gray-600 dark:text-gray-300">
-                        Connect with researchers and contribute to the growing HMAP community.
+                        Connect with other professionals and contribute to the growing HMAP community.
                       </p>
                     </div>
                   </div>
@@ -584,7 +545,7 @@ function App() {
                 <span className="text-lg font-bold">HMAP</span>
               </div>
               <p className="text-sm text-gray-600 dark:text-gray-300">
-                Human Mediated Agentic Process - Advancing human-AI collaboration in research.
+                Human Mediated Agentic Process - Advancing human-AI collaboration.
               </p>
             </div>
             <div>
@@ -599,10 +560,10 @@ function App() {
             <div>
               <h4 className="font-semibold mb-4">Community</h4>
               <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                <li><a href="docs/HMAP Researchers and Contacts.md" className="hover:text-blue-600">Researcher Directory</a></li>
+                <li><a href="docs/HMAP Researchers and Contacts.md" className="hover:text-blue-600">Expert Directory</a></li>
                 <li><a href="docs/Contributing to HMAP.md" className="hover:text-blue-600">Contributing</a></li>
                 <li><a href="https://github.com/Robertstar2000/HMAP/discussions" className="hover:text-blue-600">Discussions</a></li>
-                <li><a href="#" className="hover:text-blue-600">Events</a></li>
+                <li><a href="https://github.com/Robertstar2000/HMAP/discussions" className="hover:text-blue-600">Events</a></li>
               </ul>
             </div>
             <div>
